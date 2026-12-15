@@ -1,1 +1,1 @@
-# sylphid for Ubuntu 26.04
+# Sylphid for Ubuntu 26.04
